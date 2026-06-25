@@ -1,0 +1,167 @@
+{
+  "leads": [
+    {
+      "id": "lead_tony",
+      "name": "Tony Stark",
+      "email": "tony@starkindustries.com",
+      "phone": "2125550111",
+      "company": "Stark Industries",
+      "requirement": "Need premium tracking dashboard for Jarvis log feeds.",
+      "createdAt": "2026-06-25T09:26:31.004Z"
+    },
+    {
+      "id": "lead_rahul",
+      "name": "Rahul Sharma",
+      "email": "rahul@gmail.com",
+      "phone": "9876543210",
+      "company": "ABC Pvt Ltd",
+      "requirement": "Need AI automation for custom sales sequences.",
+      "createdAt": "2026-06-25T08:41:31.004Z"
+    },
+    {
+      "id": "lead_sarah",
+      "name": "Sarah Connor",
+      "email": "sarah.c@cyberdyne.io",
+      "phone": "2065550143",
+      "company": "Cyberdyne Systems",
+      "requirement": "Optimize database migration scripts and sync schedules.",
+      "createdAt": "2026-06-25T05:41:31.004Z"
+    },
+    {
+      "id": "lead_bruce",
+      "name": "Bruce Wayne",
+      "email": "bruce@waynecorp.com",
+      "phone": "3125550198",
+      "company": "Wayne Enterprises",
+      "requirement": "Requesting custom security workflow automation integration.",
+      "createdAt": "2026-06-24T09:41:31.004Z"
+    },
+    {
+      "id": "68da6df60889fe5c",
+      "name": "Agent Smith",
+      "email": "smith@matrix.org",
+      "phone": "5550199",
+      "company": "The Matrix",
+      "requirement": "Need AI agent coordination for system monitoring",
+      "createdAt": "2026-06-25T09:41:52.274Z"
+    },
+    {
+      "id": "94ed65e415a625d3",
+      "name": "Peter Parker",
+      "email": "peter@dailybugle.com",
+      "phone": "5550212",
+      "company": "Daily Bugle",
+      "requirement": "Need AI image sorting for spider photos",
+      "createdAt": "2026-06-25T09:48:01.881Z"
+    },
+    {
+      "id": "8267bde4640c4e49",
+      "name": "Test User 242",
+      "email": "test@example.com",
+      "phone": "555-1234",
+      "company": "Test Company LLC",
+      "requirement": "Need custom tracking validation",
+      "createdAt": "2026-06-25T10:06:23.238Z"
+    }
+  ],
+  "emails": [
+    {
+      "id": "email_tony",
+      "leadId": "lead_tony",
+      "recipient": "tony@starkindustries.com",
+      "subject": "Your AuraFlow AI Submission: Need premium tracking dashboard...",
+      "body": "\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>AuraFlow AI - Request Confirmation</title>\n  <style>\n    body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333333; margin: 0; padding: 0; background-color: #f4f6f9; }\n    .wrapper { width: 100%; background-color: #f4f6f9; padding: 30px 0; }\n    .container { max-width: 500px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; border: 1px solid #e1e8f0; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }\n    .header { background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); padding: 30px; text-align: center; color: white; }\n    .header h1 { margin: 0; font-size: 22px; }\n    .content { padding: 30px; }\n    .requirement-box { background-color: #f3f4f6; border-left: 4px solid #4f46e5; padding: 12px 16px; margin: 20px 0; border-radius: 0 6px 6px 0; }\n    .btn-container { text-align: center; margin: 25px 0; }\n    .btn { display: inline-block; background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); color: #ffffff !important; text-decoration: none; padding: 12px 24px; font-weight: 600; border-radius: 6px; }\n  </style>\n</head>\n<body>\n  <div class=\"wrapper\">\n    <div class=\"container\">\n      <div class=\"header\">\n        <h1>AuraFlow AI Proposal</h1>\n      </div>\n      <div class=\"content\">\n        <h3>Hi Tony Stark,</h3>\n        <p>Thank you for submitting your requirements. Here is a review of your request:</p>\n        <div class=\"requirement-box\">\n          <p style=\"margin: 0; font-style: italic;\">\"Need premium tracking dashboard for Jarvis log feeds.\"</p>\n        </div>\n        <p>Click the link below to access your dynamic proposal dashboard:</p>\n        <div class=\"btn-container\">\n          <a href=\"http://localhost:3000/api/track/click/track_tony_uuid\" target=\"_blank\" class=\"btn\">Access Platform Demo</a>\n        </div>\n        <p>Best regards,<br>Team AuraFlow AI</p>\n      </div>\n    </div>\n  </div>\n  <img src=\"http://localhost:3000/api/track/open/track_tony_uuid\" width=\"1\" height=\"1\" style=\"display:none;\" />\n</body>\n</html>",
+      "sentAt": "2026-06-25T09:26:31.004Z",
+      "opened": true,
+      "openedAt": "2026-06-25T09:27:31.004Z",
+      "clicks": 3,
+      "clickedAt": "2026-06-25T09:29:31.004Z",
+      "trackingId": "track_tony_uuid",
+      "targetUrl": "http://localhost:3000/demo.html?name=Tony%20Stark&requirement=Need%20premium%20tracking%20dashboard%20for%20Jarvis%20log%20feeds."
+    },
+    {
+      "id": "email_rahul",
+      "leadId": "lead_rahul",
+      "recipient": "rahul@gmail.com",
+      "subject": "Your AuraFlow AI Submission: Need AI automation...",
+      "body": "\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>AuraFlow AI - Request Confirmation</title>\n  <style>\n    body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333333; margin: 0; padding: 0; background-color: #f4f6f9; }\n    .wrapper { width: 100%; background-color: #f4f6f9; padding: 30px 0; }\n    .container { max-width: 500px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; border: 1px solid #e1e8f0; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }\n    .header { background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); padding: 30px; text-align: center; color: white; }\n    .header h1 { margin: 0; font-size: 22px; }\n    .content { padding: 30px; }\n    .requirement-box { background-color: #f3f4f6; border-left: 4px solid #4f46e5; padding: 12px 16px; margin: 20px 0; border-radius: 0 6px 6px 0; }\n    .btn-container { text-align: center; margin: 25px 0; }\n    .btn { display: inline-block; background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); color: #ffffff !important; text-decoration: none; padding: 12px 24px; font-weight: 600; border-radius: 6px; }\n  </style>\n</head>\n<body>\n  <div class=\"wrapper\">\n    <div class=\"container\">\n      <div class=\"header\">\n        <h1>AuraFlow AI Proposal</h1>\n      </div>\n      <div class=\"content\">\n        <h3>Hi Rahul Sharma,</h3>\n        <p>Thank you for submitting your requirements. Here is a review of your request:</p>\n        <div class=\"requirement-box\">\n          <p style=\"margin: 0; font-style: italic;\">\"Need AI automation for custom sales sequences.\"</p>\n        </div>\n        <p>Click the link below to access your dynamic proposal dashboard:</p>\n        <div class=\"btn-container\">\n          <a href=\"http://localhost:3000/api/track/click/track_rahul_uuid\" target=\"_blank\" class=\"btn\">Access Platform Demo</a>\n        </div>\n        <p>Best regards,<br>Team AuraFlow AI</p>\n      </div>\n    </div>\n  </div>\n  <img src=\"http://localhost:3000/api/track/open/track_rahul_uuid\" width=\"1\" height=\"1\" style=\"display:none;\" />\n</body>\n</html>",
+      "sentAt": "2026-06-25T08:41:31.004Z",
+      "opened": true,
+      "openedAt": "2026-06-25T08:51:31.004Z",
+      "clicks": 1,
+      "clickedAt": "2026-06-25T08:56:31.004Z",
+      "trackingId": "track_rahul_uuid",
+      "targetUrl": "http://localhost:3000/demo.html?name=Rahul%20Sharma&requirement=Need%20AI%20automation%20for%20custom%20sales%20sequences."
+    },
+    {
+      "id": "email_sarah",
+      "leadId": "lead_sarah",
+      "recipient": "sarah.c@cyberdyne.io",
+      "subject": "Your AuraFlow AI Submission: Optimize database migration...",
+      "body": "\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>AuraFlow AI - Request Confirmation</title>\n  <style>\n    body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333333; margin: 0; padding: 0; background-color: #f4f6f9; }\n    .wrapper { width: 100%; background-color: #f4f6f9; padding: 30px 0; }\n    .container { max-width: 500px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; border: 1px solid #e1e8f0; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }\n    .header { background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); padding: 30px; text-align: center; color: white; }\n    .header h1 { margin: 0; font-size: 22px; }\n    .content { padding: 30px; }\n    .requirement-box { background-color: #f3f4f6; border-left: 4px solid #4f46e5; padding: 12px 16px; margin: 20px 0; border-radius: 0 6px 6px 0; }\n    .btn-container { text-align: center; margin: 25px 0; }\n    .btn { display: inline-block; background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); color: #ffffff !important; text-decoration: none; padding: 12px 24px; font-weight: 600; border-radius: 6px; }\n  </style>\n</head>\n<body>\n  <div class=\"wrapper\">\n    <div class=\"container\">\n      <div class=\"header\">\n        <h1>AuraFlow AI Proposal</h1>\n      </div>\n      <div class=\"content\">\n        <h3>Hi Sarah Connor,</h3>\n        <p>Thank you for submitting your requirements. Here is a review of your request:</p>\n        <div class=\"requirement-box\">\n          <p style=\"margin: 0; font-style: italic;\">\"Optimize database migration scripts and sync schedules.\"</p>\n        </div>\n        <p>Click the link below to access your dynamic proposal dashboard:</p>\n        <div class=\"btn-container\">\n          <a href=\"http://localhost:3000/api/track/click/track_sarah_uuid\" target=\"_blank\" class=\"btn\">Access Platform Demo</a>\n        </div>\n        <p>Best regards,<br>Team AuraFlow AI</p>\n      </div>\n    </div>\n  </div>\n  <img src=\"http://localhost:3000/api/track/open/track_sarah_uuid\" width=\"1\" height=\"1\" style=\"display:none;\" />\n</body>\n</html>",
+      "sentAt": "2026-06-25T05:41:31.004Z",
+      "opened": true,
+      "openedAt": "2026-06-25T06:11:31.004Z",
+      "clicks": 0,
+      "clickedAt": null,
+      "trackingId": "track_sarah_uuid",
+      "targetUrl": "http://localhost:3000/demo.html?name=Sarah%20Connor&requirement=Optimize%20database%20migration%20scripts%20and%20sync%20schedules."
+    },
+    {
+      "id": "email_bruce",
+      "leadId": "lead_bruce",
+      "recipient": "bruce@waynecorp.com",
+      "subject": "Your AuraFlow AI Submission: Requesting custom security...",
+      "body": "\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>AuraFlow AI - Request Confirmation</title>\n  <style>\n    body { font-family: 'Segoe UI', sans-serif; line-height: 1.6; color: #333333; margin: 0; padding: 0; background-color: #f4f6f9; }\n    .wrapper { width: 100%; background-color: #f4f6f9; padding: 30px 0; }\n    .container { max-width: 500px; margin: 0 auto; background-color: #ffffff; border-radius: 8px; overflow: hidden; border: 1px solid #e1e8f0; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }\n    .header { background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); padding: 30px; text-align: center; color: white; }\n    .header h1 { margin: 0; font-size: 22px; }\n    .content { padding: 30px; }\n    .requirement-box { background-color: #f3f4f6; border-left: 4px solid #4f46e5; padding: 12px 16px; margin: 20px 0; border-radius: 0 6px 6px 0; }\n    .btn-container { text-align: center; margin: 25px 0; }\n    .btn { display: inline-block; background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%); color: #ffffff !important; text-decoration: none; padding: 12px 24px; font-weight: 600; border-radius: 6px; }\n  </style>\n</head>\n<body>\n  <div class=\"wrapper\">\n    <div class=\"container\">\n      <div class=\"header\">\n        <h1>AuraFlow AI Proposal</h1>\n      </div>\n      <div class=\"content\">\n        <h3>Hi Bruce Wayne,</h3>\n        <p>Thank you for submitting your requirements. Here is a review of your request:</p>\n        <div class=\"requirement-box\">\n          <p style=\"margin: 0; font-style: italic;\">\"Requesting custom security workflow automation integration.\"</p>\n        </div>\n        <p>Click the link below to access your dynamic proposal dashboard:</p>\n        <div class=\"btn-container\">\n          <a href=\"http://localhost:3000/api/track/click/track_bruce_uuid\" target=\"_blank\" class=\"btn\">Access Platform Demo</a>\n        </div>\n        <p>Best regards,<br>Team AuraFlow AI</p>\n      </div>\n    </div>\n  </div>\n  <img src=\"http://localhost:3000/api/track/open/track_bruce_uuid\" width=\"1\" height=\"1\" style=\"display:none;\" />\n</body>\n</html>",
+      "sentAt": "2026-06-24T09:41:31.004Z",
+      "opened": false,
+      "openedAt": null,
+      "clicks": 0,
+      "clickedAt": null,
+      "trackingId": "track_bruce_uuid",
+      "targetUrl": "http://localhost:3000/demo.html?name=Bruce%20Wayne&requirement=Requesting%20custom%20security%20workflow%20automation%20integration."
+    },
+    {
+      "id": "4b63a8b7058b8941",
+      "leadId": "68da6df60889fe5c",
+      "recipient": "smith@matrix.org",
+      "subject": "Your AuraFlow AI Submission: Need AI agent coordination for...",
+      "body": "\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>AuraFlow AI - Request Confirmation</title>\n  <style>\n    body {\n      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n      line-height: 1.6;\n      color: #333333;\n      margin: 0;\n      padding: 0;\n      background-color: #f4f6f9;\n    }\n    .wrapper {\n      width: 100%;\n      background-color: #f4f6f9;\n      padding: 40px 0;\n    }\n    .container {\n      max-width: 600px;\n      margin: 0 auto;\n      background-color: #ffffff;\n      border-radius: 12px;\n      overflow: hidden;\n      box-shadow: 0 8px 30px rgba(0,0,0,0.05);\n      border: 1px solid #e1e8f0;\n    }\n    .header {\n      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);\n      padding: 40px;\n      text-align: center;\n    }\n    .header h1 {\n      color: #ffffff;\n      margin: 0;\n      font-size: 26px;\n      font-weight: 700;\n      letter-spacing: -0.5px;\n    }\n    .header p {\n      color: #e0e7ff;\n      margin: 10px 0 0 0;\n      font-size: 16px;\n    }\n    .content {\n      padding: 40px;\n      background-color: #ffffff;\n    }\n    .content h2 {\n      margin-top: 0;\n      font-size: 20px;\n      color: #1f2937;\n    }\n    .requirement-box {\n      background-color: #f3f4f6;\n      border-left: 4px solid #4f46e5;\n      padding: 15px 20px;\n      margin: 25px 0;\n      border-radius: 0 8px 8px 0;\n    }\n    .requirement-label {\n      font-size: 12px;\n      text-transform: uppercase;\n      letter-spacing: 0.5px;\n      color: #6b7280;\n      font-weight: bold;\n      margin-bottom: 5px;\n    }\n    .requirement-text {\n      color: #374151;\n      font-size: 15px;\n      font-style: italic;\n      margin: 0;\n    }\n    .btn-container {\n      text-align: center;\n      margin: 35px 0 20px;\n    }\n    .btn {\n      display: inline-block;\n      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);\n      color: #ffffff !important;\n      text-decoration: none;\n      padding: 14px 30px;\n      font-weight: 600;\n      font-size: 16px;\n      border-radius: 8px;\n      box-shadow: 0 4px 15px rgba(79, 70, 229, 0.3);\n      transition: transform 0.2s, box-shadow 0.2s;\n    }\n    .footer {\n      background-color: #f9fafb;\n      padding: 30px 40px;\n      text-align: center;\n      border-top: 1px solid #f3f4f6;\n      font-size: 13px;\n      color: #9ca3af;\n    }\n    .footer a {\n      color: #4f46e5;\n      text-decoration: none;\n    }\n  </style>\n</head>\n<body>\n  <div class=\"wrapper\">\n    <div class=\"container\">\n      <div class=\"header\">\n        <h1>AuraFlow AI</h1>\n        <p>Intelligent Workflow Automation</p>\n      </div>\n      <div class=\"content\">\n        <h2>Hi Agent Smith,</h2>\n        <p>Thank you for reaching out to us. We have received your inquiry and our team is already reviewing your requirements to tailor the perfect solution.</p>\n        \n        <div class=\"requirement-box\">\n          <div class=\"requirement-label\">Your Submitted Requirement</div>\n          <p class=\"requirement-text\">\"Need AI agent coordination for system monitoring\"</p>\n        </div>\n        \n        <p>We've created a custom, interactive simulation workspace for you to explore our capabilities in real-time. Please click the button below to claim your access:</p>\n        \n        <div class=\"btn-container\">\n          <a href=\"http://localhost:3000/api/track/click/ffa0178e-9bed-41b7-9b87-46e43135e7a5\" target=\"_blank\" class=\"btn\">Access Platform Demo</a>\n        </div>\n        \n        <p>If you have any questions or would like to modify your submission, feel free to reply directly to this email.</p>\n        \n        <p>Best regards,<br><strong>Team AuraFlow AI</strong></p>\n      </div>\n      <div class=\"footer\">\n        <p>&copy; 2026 AuraFlow AI Inc. All rights reserved.</p>\n        <p>100 Pine Street, Suite 1200, San Francisco, CA 94111</p>\n        <p><a href=\"http://localhost:3000/api/track/click/ffa0178e-9bed-41b7-9b87-46e43135e7a5\">Manage Subscriptions</a> &bull; <a href=\"http://localhost:3000/api/track/click/ffa0178e-9bed-41b7-9b87-46e43135e7a5\">Privacy Policy</a></p>\n      </div>\n    </div>\n  </div>\n  \n  <!-- Email Open Tracking Pixel -->\n  <img src=\"http://localhost:3000/api/track/open/ffa0178e-9bed-41b7-9b87-46e43135e7a5\" width=\"1\" height=\"1\" alt=\"\" style=\"display:block; border:none; outline:none; margin: 0; padding: 0;\" />\n</body>\n</html>\n  ",
+      "sentAt": "2026-06-25T09:41:52.276Z",
+      "opened": true,
+      "openedAt": "2026-06-25T09:41:52.289Z",
+      "clicks": 1,
+      "clickedAt": "2026-06-25T09:41:52.295Z",
+      "trackingId": "ffa0178e-9bed-41b7-9b87-46e43135e7a5",
+      "targetUrl": "http://localhost:3000/demo.html?name=Agent%20Smith&requirement=Need%20AI%20agent%20coordination%20for%20system%20monitoring"
+    },
+    {
+      "id": "10de78f88bb2fa5e",
+      "leadId": "94ed65e415a625d3",
+      "recipient": "peter@dailybugle.com",
+      "subject": "Your AuraFlow AI Submission: Need AI image sorting for spid...",
+      "body": "\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>AuraFlow AI - Request Confirmation</title>\n  <style>\n    body {\n      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n      line-height: 1.6;\n      color: #333333;\n      margin: 0;\n      padding: 0;\n      background-color: #f4f6f9;\n    }\n    .wrapper {\n      width: 100%;\n      background-color: #f4f6f9;\n      padding: 40px 0;\n    }\n    .container {\n      max-width: 600px;\n      margin: 0 auto;\n      background-color: #ffffff;\n      border-radius: 12px;\n      overflow: hidden;\n      box-shadow: 0 8px 30px rgba(0,0,0,0.05);\n      border: 1px solid #e1e8f0;\n    }\n    .header {\n      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);\n      padding: 40px;\n      text-align: center;\n    }\n    .header h1 {\n      color: #ffffff;\n      margin: 0;\n      font-size: 26px;\n      font-weight: 700;\n      letter-spacing: -0.5px;\n    }\n    .header p {\n      color: #e0e7ff;\n      margin: 10px 0 0 0;\n      font-size: 16px;\n    }\n    .content {\n      padding: 40px;\n      background-color: #ffffff;\n    }\n    .content h2 {\n      margin-top: 0;\n      font-size: 20px;\n      color: #1f2937;\n    }\n    .requirement-box {\n      background-color: #f3f4f6;\n      border-left: 4px solid #4f46e5;\n      padding: 15px 20px;\n      margin: 25px 0;\n      border-radius: 0 8px 8px 0;\n    }\n    .requirement-label {\n      font-size: 12px;\n      text-transform: uppercase;\n      letter-spacing: 0.5px;\n      color: #6b7280;\n      font-weight: bold;\n      margin-bottom: 5px;\n    }\n    .requirement-text {\n      color: #374151;\n      font-size: 15px;\n      font-style: italic;\n      margin: 0;\n    }\n    .btn-container {\n      text-align: center;\n      margin: 35px 0 20px;\n    }\n    .btn {\n      display: inline-block;\n      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);\n      color: #ffffff !important;\n      text-decoration: none;\n      padding: 14px 30px;\n      font-weight: 600;\n      font-size: 16px;\n      border-radius: 8px;\n      box-shadow: 0 4px 15px rgba(79, 70, 229, 0.3);\n      transition: transform 0.2s, box-shadow 0.2s;\n    }\n    .footer {\n      background-color: #f9fafb;\n      padding: 30px 40px;\n      text-align: center;\n      border-top: 1px solid #f3f4f6;\n      font-size: 13px;\n      color: #9ca3af;\n    }\n    .footer a {\n      color: #4f46e5;\n      text-decoration: none;\n    }\n  </style>\n</head>\n<body>\n  <div class=\"wrapper\">\n    <div class=\"container\">\n      <div class=\"header\">\n        <h1>AuraFlow AI</h1>\n        <p>Intelligent Workflow Automation</p>\n      </div>\n      <div class=\"content\">\n        <h2>Hi Peter Parker,</h2>\n        <p>Thank you for reaching out to us. We have received your inquiry and our team is already reviewing your requirements to tailor the perfect solution.</p>\n        \n        <div class=\"requirement-box\">\n          <div class=\"requirement-label\">Your Submitted Requirement</div>\n          <p class=\"requirement-text\">\"Need AI image sorting for spider photos\"</p>\n        </div>\n        \n        <p>We've created a custom, interactive simulation workspace for you to explore our capabilities in real-time. Please click the button below to claim your access:</p>\n        \n        <div class=\"btn-container\">\n          <a href=\"http://localhost:3000/api/track/click/806395e5-9059-4c8e-b7fe-87e7b939fd7f\" target=\"_blank\" class=\"btn\">Access Platform Demo</a>\n        </div>\n        \n        <p>If you have any questions or would like to modify your submission, feel free to reply directly to this email.</p>\n        \n        <p>Best regards,<br><strong>Team AuraFlow AI</strong></p>\n      </div>\n      <div class=\"footer\">\n        <p>&copy; 2026 AuraFlow AI Inc. All rights reserved.</p>\n        <p>100 Pine Street, Suite 1200, San Francisco, CA 94111</p>\n        <p><a href=\"http://localhost:3000/api/track/click/806395e5-9059-4c8e-b7fe-87e7b939fd7f\">Manage Subscriptions</a> &bull; <a href=\"http://localhost:3000/api/track/click/806395e5-9059-4c8e-b7fe-87e7b939fd7f\">Privacy Policy</a></p>\n      </div>\n    </div>\n  </div>\n  \n  <!-- Email Open Tracking Pixel -->\n  <img src=\"http://localhost:3000/api/track/open/806395e5-9059-4c8e-b7fe-87e7b939fd7f\" width=\"1\" height=\"1\" alt=\"\" style=\"display:block; border:none; outline:none; margin: 0; padding: 0;\" />\n</body>\n</html>\n  ",
+      "sentAt": "2026-06-25T09:48:02.238Z",
+      "opened": false,
+      "openedAt": null,
+      "clicks": 0,
+      "clickedAt": null,
+      "trackingId": "806395e5-9059-4c8e-b7fe-87e7b939fd7f",
+      "targetUrl": "http://localhost:3000/demo.html?name=Peter%20Parker&requirement=Need%20AI%20image%20sorting%20for%20spider%20photos"
+    },
+    {
+      "id": "a7853ea94763d0a3",
+      "leadId": "8267bde4640c4e49",
+      "recipient": "test@example.com",
+      "subject": "Your AuraFlow AI Submission: Need custom tracking validatio...",
+      "body": "\n<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n  <title>AuraFlow AI - Request Confirmation</title>\n  <style>\n    body {\n      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;\n      line-height: 1.6;\n      color: #333333;\n      margin: 0;\n      padding: 0;\n      background-color: #f4f6f9;\n    }\n    .wrapper {\n      width: 100%;\n      background-color: #f4f6f9;\n      padding: 40px 0;\n    }\n    .container {\n      max-width: 600px;\n      margin: 0 auto;\n      background-color: #ffffff;\n      border-radius: 12px;\n      overflow: hidden;\n      box-shadow: 0 8px 30px rgba(0,0,0,0.05);\n      border: 1px solid #e1e8f0;\n    }\n    .header {\n      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);\n      padding: 40px;\n      text-align: center;\n    }\n    .header h1 {\n      color: #ffffff;\n      margin: 0;\n      font-size: 26px;\n      font-weight: 700;\n      letter-spacing: -0.5px;\n    }\n    .header p {\n      color: #e0e7ff;\n      margin: 10px 0 0 0;\n      font-size: 16px;\n    }\n    .content {\n      padding: 40px;\n      background-color: #ffffff;\n    }\n    .content h2 {\n      margin-top: 0;\n      font-size: 20px;\n      color: #1f2937;\n    }\n    .requirement-box {\n      background-color: #f3f4f6;\n      border-left: 4px solid #4f46e5;\n      padding: 15px 20px;\n      margin: 25px 0;\n      border-radius: 0 8px 8px 0;\n    }\n    .requirement-label {\n      font-size: 12px;\n      text-transform: uppercase;\n      letter-spacing: 0.5px;\n      color: #6b7280;\n      font-weight: bold;\n      margin-bottom: 5px;\n    }\n    .requirement-text {\n      color: #374151;\n      font-size: 15px;\n      font-style: italic;\n      margin: 0;\n    }\n    .btn-container {\n      text-align: center;\n      margin: 35px 0 20px;\n    }\n    .btn {\n      display: inline-block;\n      background: linear-gradient(135deg, #4f46e5 0%, #7c3aed 100%);\n      color: #ffffff !important;\n      text-decoration: none;\n      padding: 14px 30px;\n      font-weight: 600;\n      font-size: 16px;\n      border-radius: 8px;\n      box-shadow: 0 4px 15px rgba(79, 70, 229, 0.3);\n      transition: transform 0.2s, box-shadow 0.2s;\n    }\n    .footer {\n      background-color: #f9fafb;\n      padding: 30px 40px;\n      text-align: center;\n      border-top: 1px solid #f3f4f6;\n      font-size: 13px;\n      color: #9ca3af;\n    }\n    .footer a {\n      color: #4f46e5;\n      text-decoration: none;\n    }\n  </style>\n</head>\n<body>\n  <div class=\"wrapper\">\n    <div class=\"container\">\n      <div class=\"header\">\n        <h1>AuraFlow AI</h1>\n        <p>Intelligent Workflow Automation</p>\n      </div>\n      <div class=\"content\">\n        <h2>Hi Test User 242,</h2>\n        <p>Thank you for reaching out to us. We have received your inquiry and our team is already reviewing your requirements to tailor the perfect solution.</p>\n        \n        <div class=\"requirement-box\">\n          <div class=\"requirement-label\">Your Submitted Requirement</div>\n          <p class=\"requirement-text\">\"Need custom tracking validation\"</p>\n        </div>\n        \n        <p>We've created a custom, interactive simulation workspace for you to explore our capabilities in real-time. Please click the button below to claim your access:</p>\n        \n        <div class=\"btn-container\">\n          <a href=\"http://localhost:3000/api/track/click/673d6c03-84fb-48ee-89ef-6d6a7cd58103\" target=\"_blank\" class=\"btn\">Access Platform Demo</a>\n        </div>\n        \n        <p>If you have any questions or would like to modify your submission, feel free to reply directly to this email.</p>\n        \n        <p>Best regards,<br><strong>Team AuraFlow AI</strong></p>\n      </div>\n      <div class=\"footer\">\n        <p>&copy; 2026 AuraFlow AI Inc. All rights reserved.</p>\n        <p>100 Pine Street, Suite 1200, San Francisco, CA 94111</p>\n        <p><a href=\"http://localhost:3000/api/track/click/673d6c03-84fb-48ee-89ef-6d6a7cd58103\">Manage Subscriptions</a> &bull; <a href=\"http://localhost:3000/api/track/click/673d6c03-84fb-48ee-89ef-6d6a7cd58103\">Privacy Policy</a></p>\n      </div>\n    </div>\n  </div>\n  \n  <!-- Email Open Tracking Pixel -->\n  <img src=\"http://localhost:3000/api/track/open/673d6c03-84fb-48ee-89ef-6d6a7cd58103\" width=\"1\" height=\"1\" alt=\"\" style=\"display:block; border:none; outline:none; margin: 0; padding: 0;\" />\n</body>\n</html>\n  ",
+      "sentAt": "2026-06-25T10:06:23.242Z",
+      "opened": true,
+      "openedAt": "2026-06-25T10:06:23.257Z",
+      "clicks": 1,
+      "clickedAt": "2026-06-25T10:06:23.271Z",
+      "trackingId": "673d6c03-84fb-48ee-89ef-6d6a7cd58103",
+      "targetUrl": "http://localhost:3000/demo.html?name=Test%20User%20242&requirement=Need%20custom%20tracking%20validation"
+    }
+  ]
+}

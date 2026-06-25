@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AuraFlow AI - Enterprise Automation Solutions</title>
+  <!-- Google Fonts & Stylesheets -->
+  <link rel="stylesheet" href="/css/style.css">
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="dark-theme">
+  <div class="hero-glow"></div>
+  <div class="hero-glow-2"></div>
+  
+  <div class="container">
+    <header style="padding: 24px 0; display: flex; justify-content: space-between; align-items: center;">
+      <div class="brand">
+        <div class="brand-icon">A</div>
+        <span class="brand-name">AuraFlow AI</span>
+      </div>
+      <a href="/dashboard.html" class="btn btn-secondary">
+        <i class="fa-solid fa-gauge-high"></i> Admin Dashboard
+      </a>
+    </header>
+    
+    <main class="hero-section">
+      <!-- Hero Details -->
+      <div class="hero-info">
+        <h1 class="hero-title">Automate your outreach with <span>Next-Gen AI</span></h1>
+        <p class="hero-subtitle">
+          Submit your business requirements below. Our automated system will instantaneously generate and dispatch a customized platform integration strategy proposal, tailored directly to your enterprise specifications.
+        </p>
+        
+        <div style="display: flex; flex-direction: column; gap: 16px; margin-top: 20px;">
+          <div style="display: flex; gap: 16px; align-items: flex-start;">
+            <div style="color: var(--secondary); font-size: 20px; padding-top: 2px;">
+              <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div>
+              <h3 style="font-size: 16px; margin-bottom: 4px;">Dynamic Proposal Compositions</h3>
+              <p style="color: var(--text-muted); font-size: 14px;">Instant emails composed dynamically with your specific industry automation needs.</p>
+            </div>
+          </div>
+          
+          <div style="display: flex; gap: 16px; align-items: flex-start;">
+            <div style="color: var(--secondary); font-size: 20px; padding-top: 2px;">
+              <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div>
+              <h3 style="font-size: 16px; margin-bottom: 4px;">Integrated Tracking Pipelines</h3>
+              <p style="color: var(--text-muted); font-size: 14px;">Monitors delivery, views, clicks, and analytics across all generated proposals.</p>
+            </div>
+          </div>
+          
+          <div style="display: flex; gap: 16px; align-items: flex-start;">
+            <div style="color: var(--secondary); font-size: 20px; padding-top: 2px;">
+              <i class="fa-solid fa-circle-check"></i>
+            </div>
+            <div>
+              <h3 style="font-size: 16px; margin-bottom: 4px;">Unified Control Room</h3>
+              <p style="color: var(--text-muted); font-size: 14px;">Real-time stats dashboard displaying engagement and conversation conversion rates.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Lead Form Card -->
+      <div class="glass-card form-container" id="formCard">
+        <!-- Form View -->
+        <div id="leadFormView">
+          <h2 class="form-title">Request a Consultation</h2>
+          <p class="form-subtitle">Fill in the fields below to trigger your automated demo setup.</p>
+          
+          <form id="leadForm" novalidate>
+            <div class="form-group">
+              <label class="form-label" for="fullName">Full Name <span style="color: var(--danger);">*</span></label>
+              <input type="text" class="form-control" id="fullName" placeholder="Rahul Sharma" required>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: 1fr; gap: 0 16px;">
+              <div class="form-group">
+                <label class="form-label" for="email">Email Address <span style="color: var(--danger);">*</span></label>
+                <input type="email" class="form-control" id="email" placeholder="rahul@gmail.com" required>
+              </div>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 16px;">
+              <div class="form-group">
+                <label class="form-label" for="phone">Phone Number <span style="color: var(--danger);">*</span></label>
+                <input type="tel" class="form-control" id="phone" placeholder="9876543210" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="company">Company Name</label>
+                <input type="text" class="form-control" id="company" placeholder="ABC Pvt Ltd">
+              </div>
+            </div>
+            
+            <div class="form-group">
+              <label class="form-label" for="requirement">Requirement / Message <span style="color: var(--danger);">*</span></label>
+              <textarea class="form-control" id="requirement" placeholder="Need AI automation tools for lead followups..." required></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 10px;" id="submitBtn">
+              <span>Submit Request</span> <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+        
+        <!-- Success View (Hidden by default) -->
+        <div id="successView" class="success-state" style="display: none;">
+          <div class="success-icon">
+            <i class="fa-solid fa-check"></i>
+          </div>
+          <h2 class="form-title" style="margin-bottom: 12px;">Submission Received!</h2>
+          <p style="color: var(--text-secondary); line-height: 1.6; margin-bottom: 24px; font-size: 15px;">
+            Hi <strong id="successName" style="color: var(--text-primary);">Rahul</strong>, thank you for reaching out. We have logged your requirement and dispatched your customized tracking simulation.
+          </p>
+          <div style="background: rgba(0,0,0,0.15); border: 1px solid var(--card-border); padding: 16px; border-radius: var(--border-radius-md); text-align: left; margin-bottom: 30px; font-size: 14px;">
+            <div style="display: flex; justify-content: space-between; margin-bottom: 8px;">
+              <span style="color: var(--text-muted);">Email Sent To:</span>
+              <span id="successEmail" style="font-weight: 500;">rahul@gmail.com</span>
+            </div>
+            <div style="display: flex; justify-content: space-between;">
+              <span style="color: var(--text-muted);">Delivery Status:</span>
+              <span id="successDelivery" style="color: var(--success); font-weight: 600;"><i class="fa-solid fa-circle-nodes"></i> Mock Active</span>
+            </div>
+          </div>
+          
+          <div style="display: flex; flex-direction: column; gap: 12px;">
+            <a href="/dashboard.html" class="btn btn-primary">
+              <i class="fa-solid fa-gauge-high"></i> Go to Admin Dashboard
+            </a>
+            <button class="btn btn-secondary" id="resetFormBtn">
+              Submit Another Response
+            </button>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+  
+  <div class="toast-container" id="toastContainer"></div>
+  
+  <script src="/js/app.js"></script>
+</body>
+</html>

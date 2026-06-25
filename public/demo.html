@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AuraFlow AI - Customized Solutions Sandbox</title>
+  <!-- Google Fonts & Stylesheets -->
+  <link rel="stylesheet" href="/css/style.css">
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    /* Unique animations for sandbox simulation page */
+    .loader-bar {
+      width: 100%;
+      height: 6px;
+      background: var(--bg-tertiary);
+      border-radius: 3px;
+      overflow: hidden;
+      margin: 24px 0;
+    }
+    .loader-fill {
+      height: 100%;
+      background: var(--gradient-glow);
+      width: 0%;
+      animation: fill-loader 3s forwards cubic-bezier(0.1, 0.8, 0.3, 1);
+    }
+    @keyframes fill-loader {
+      to { width: 100%; }
+    }
+    .pulsing-node {
+      display: inline-block;
+      width: 8px;
+      height: 8px;
+      background: var(--success);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--success-glow);
+      animation: pulse-node 1.5s infinite;
+      vertical-align: middle;
+      margin-right: 6px;
+    }
+    @keyframes pulse-node {
+      0% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.4); opacity: 0.5; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body class="dark-theme">
+  
+  <div class="demo-landing">
+    <div class="hero-glow"></div>
+    <div class="hero-glow-2"></div>
+    
+    <div class="glass-card demo-card">
+      <div class="demo-logo">A</div>
+      <h1 class="demo-title">Sandbox Workspace</h1>
+      <p class="demo-text">
+        Welcome to your customized AuraFlow AI dashboard simulation. We have configured a workspace environment tailored to your submitted inquiry.
+      </p>
+      
+      <!-- Personalized details box -->
+      <div class="demo-personalized">
+        <div class="demo-meta-label">Workspace Owner</div>
+        <div class="demo-meta-val" id="leadName">Loading Lead...</div>
+        
+        <div class="demo-meta-label">Configured Objective</div>
+        <div class="demo-meta-val" id="leadRequirement" style="font-style: italic; border-left: 2px solid var(--primary); padding-left: 12px;">
+          "Loading requirements..."
+        </div>
+      </div>
+      
+      <!-- Visual tracking feedback node -->
+      <div style="font-size: 13px; color: var(--text-muted); margin-bottom: 24px;">
+        <span class="pulsing-node"></span>
+        Click tracking successfully logged &bull; Redirect node active
+      </div>
+      
+      <!-- Interactive loading simulation -->
+      <div style="text-align: left; background: rgba(0,0,0,0.2); padding: 20px; border-radius: var(--border-radius-md); border: 1px solid var(--card-border);">
+        <div style="display: flex; justify-content: space-between; font-size: 13px; font-weight: 600;">
+          <span>Assembling Custom NLP Nodes...</span>
+          <span style="color: var(--secondary);">Active</span>
+        </div>
+        <div class="loader-bar">
+          <div class="loader-fill"></div>
+        </div>
+        <div style="font-size: 12px; color: var(--text-muted); text-align: center;">
+          Connecting secure webhook routes to AuraFlow Engine
+        </div>
+      </div>
+      
+      <!-- Action Buttons -->
+      <div style="display: flex; gap: 16px; justify-content: center; margin-top: 36px;">
+        <a href="/dashboard.html" class="btn btn-primary">
+          <i class="fa-solid fa-gauge-high"></i> Back to Admin Dashboard
+        </a>
+        <button class="btn btn-secondary" onclick="window.close()">
+          Close Simulation
+        </button>
+      </div>
+    </div>
+  </div>
+  
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Parse query params to show personalized greetings
+      const params = new URLSearchParams(window.location.search);
+      const name = params.get('name');
+      const requirement = params.get('requirement');
+      
+      const nameEl = document.getElementById('leadName');
+      const reqEl = document.getElementById('leadRequirement');
+      
+      if (name) {
+        nameEl.textContent = name;
+      } else {
+        nameEl.textContent = 'Guest User';
+      }
+      
+      if (requirement) {
+        reqEl.textContent = `"${requirement}"`;
+      } else {
+        reqEl.textContent = '"Standard workflow optimization inquiry"';
+      }
+    });
+  </script>
+</body>
+</html>
